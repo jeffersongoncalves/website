@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## 13.45.0 - 2026-12-07
+
+Bump Laravel to v13.45.0
+
+### What's Changed
+
+* ci: sync dependabot-auto-merge with the approved template by @jeffersongoncalves in https://github.com/jeffersongoncalves/website/pull/28
+* chore(deps): bump the composer-deps group with 6 updates by @dependabot[bot] in https://github.com/jeffersongoncalves/website/pull/30
+* chore(deps-dev): bump the npm-deps group with 2 updates by @dependabot[bot] in https://github.com/jeffersongoncalves/website/pull/29
+* fix(deps): bump livewire/livewire to v4.4.12 by @jeffersongoncalves in https://github.com/jeffersongoncalves/website/pull/31
+
+**Full Changelog**: https://github.com/jeffersongoncalves/website/compare/13.44.1...13.45.0
+
 ## 13.42.0 - 2026-11-14
 
 Bump Laravel to v13.42.0

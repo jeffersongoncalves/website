@@ -88,7 +88,7 @@ jobs:
 
       - name: Update Changelog
         if: steps.check.outputs.updated == 'true'
-        uses: stefanzweifel/changelog-updater-action@f7c43fed0c8760b25199be6eae5c28fc22830ec6 # v1
+        uses: stefanzweifel/changelog-updater-action@c3660f6019ba507bbd3328a01f623b2b3f7f46ba # v1
         with:
           release-date: ${{ steps.release.outputs.date }}
           release-notes: ${{ steps.release.outputs.body }}
@@ -97,7 +97,7 @@ jobs:
 
       - name: Commit updated CHANGELOG
         if: steps.check.outputs.updated == 'true'
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7
         with:
           branch: main
           commit_message: Update CHANGELOG

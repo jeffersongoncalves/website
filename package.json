@@ -15,7 +15,7 @@
     "husky": "^9.1.7",
     "laravel-vite-plugin": "^3.2.1",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vite-plugin-compression2": "^2.5.4"
   },
   "dependencies": {
